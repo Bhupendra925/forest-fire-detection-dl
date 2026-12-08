@@ -91,8 +91,7 @@ Python, TensorFlow/Keras, NumPy, Matplotlib, scikit-learn, KaggleHub, Google Col
 - AI tools were used to assist with writing and debugging the code. Training and evaluation were run by me.
 
 ## Author
-**[Your Name]**
-- LinkedIn: [your LinkedIn profile link]
-- Email: [your email]
-- GitHub: [your GitHub profile link]
+**Bhupendra Vishwakarma**
+- LinkedIn: [https://www.linkedin.com/in/bhupendra-vishwakarmaa]
+- Email: [bhupendravi925@gmail.com]
 
